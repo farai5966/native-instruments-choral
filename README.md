@@ -74,3 +74,4 @@ User presets live under `%USERPROFILE%\Documents\Native Instruments\User Content
 Native Instruments, Choral, and MediaBay are trademarks of Native Instruments GmbH. This page describes the plugin for Windows 10 and 11 users; version numbers and release dates reflect published updates.
 
 <!-- m:63b68976f9 -->
+
